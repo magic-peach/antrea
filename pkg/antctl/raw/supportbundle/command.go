@@ -536,7 +536,7 @@ func getClusterInfo(w io.Writer, k8sClient kubernetes.Interface) error {
 		return nil
 	})
 	g.Go(func() error {
-		// These are the ConfigMaps created by Antrea in the the kube-system Namespace.
+		// These are the ConfigMaps created by Antrea in the kube-system Namespace.
 		configMapNames := []string{
 			"antrea-config",
 			"antrea-ca",

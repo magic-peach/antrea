@@ -272,7 +272,7 @@ func (c *ExternalIPPoolController) getIPAllocator(poolName string) (ipallocator.
 	return ipAllocator, exists
 }
 
-// AllocateIPFromPool allocates an IP from the the given IP pool.
+// AllocateIPFromPool allocates an IP from the given IP pool.
 func (c *ExternalIPPoolController) AllocateIPFromPool(ipPoolName string) (net.IP, error) {
 	c.handlersWaitGroup.Wait()
 	ipAllocator, exists := c.getIPAllocator(ipPoolName)
