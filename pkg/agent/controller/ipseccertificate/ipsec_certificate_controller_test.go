@@ -66,7 +66,7 @@ func newFakeController(t *testing.T, clock clock.WithTicker) *fakeController {
 	fakeClient := fake.NewSimpleClientset()
 	listCSRAction := k8stesting.NewRootListAction(certificatesv1.SchemeGroupVersion.WithResource("certificatesigningrequests"), certificatesv1.SchemeGroupVersion.WithKind("CertificateSigningRequest"), metav1.ListOptions{})
 
-	// add an reactor to fill the Name and UID in the Create request.
+	// add a reactor to fill the Name and UID in the Create request.
 	fakeClient.PrependReactor("create", "certificatesigningrequests", k8stesting.ReactionFunc(
 		func(action k8stesting.Action) (handled bool, ret runtime.Object, err error) {
 			csr := action.(k8stesting.CreateAction).GetObject().(*certificatesv1.CertificateSigningRequest)
@@ -78,7 +78,7 @@ func newFakeController(t *testing.T, clock clock.WithTicker) *fakeController {
 			return false, csr, nil
 		}),
 	)
-	// add an reactor to honor the fieldsSelector in the List request.
+	// add a reactor to honor the fieldsSelector in the List request.
 	fakeClient.PrependReactor("list", "certificatesigningrequests", func(action k8stesting.Action) (bool, runtime.Object, error) {
 		var csrList *certificatesv1.CertificateSigningRequestList
 		// list CSRs using the original reactors.

@@ -347,7 +347,7 @@ use the labels to apply an equivalent complexity or size to the task at hand.
 
 Size labels include:
 
-* `size/XS` -- denotes a extra small issue, or PR that changes 0-9 lines, ignoring generated files
+* `size/XS` -- denotes an extra small issue, or PR that changes 0-9 lines, ignoring generated files
 * `size/S` -- denotes a small issue, or PR that changes 10-29 lines, ignoring generated files
 * `size/M` -- denotes a medium issue, or PR that changes 30-99 lines, ignoring generated files
 * `size/L` -- denotes a large issue, or PR that changes 100-499 lines, ignoring generated files

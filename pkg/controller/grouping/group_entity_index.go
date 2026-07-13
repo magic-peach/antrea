@@ -188,7 +188,7 @@ type GroupEntityIndex struct {
 	// selectorItems stores all selectorItems.
 	selectorItems map[string]*selectorItem
 	// selectorItemIndex is nested map from entityType to Namespace to keys of selectorItems.
-	// It's used to filter potential selectorItems when matching an labelItem.
+	// It's used to filter potential selectorItems when matching a labelItem.
 	// Cluster scoped selectorItems are stored under empty Namespace "".
 	selectorItemIndex map[entityType]map[string]sets.Set[string]
 

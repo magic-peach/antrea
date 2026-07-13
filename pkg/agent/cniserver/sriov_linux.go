@@ -61,7 +61,7 @@ func newSriovNet() *sriovNet {
 	return &sriovNet{}
 }
 
-// Note: The following fuction is coming from https://github.com/k8snetworkplumbingwg/sriov-cni/blob/master/pkg/utils/utils.go
+// Note: The following function is coming from https://github.com/k8snetworkplumbingwg/sriov-cni/blob/master/pkg/utils/utils.go
 // The permanent link is https://github.com/k8snetworkplumbingwg/sriov-cni/blob/3d9014b16bd22ed3381f41cd6ad097b8b741cab2/pkg/utils/utils.go#L186-L211
 // We can't directly import the package in go.mod due to the sriov-cni repo has no v2 module yet. it reports:
 // "require github.com/k8snetworkplumbingwg/sriov-cni: version “v2.9.0” invalid: should be v0 or v1, not v2.""

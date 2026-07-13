@@ -293,7 +293,7 @@ func TestSelfSignedCertProviderRun(t *testing.T) {
 				objs = append(objs, tt.existingSecret)
 			}
 			client := fakeclientset.NewSimpleClientset(objs...)
-			// mock the generateSelfSignedCertKey fuction
+			// mock the generateSelfSignedCertKey function
 			generateSelfSignedCertKey := func(_ string, _ []net.IP, _ []string) ([]byte, []byte, error) {
 				return testOneYearCert2, testOneYearKey2, nil
 			}
