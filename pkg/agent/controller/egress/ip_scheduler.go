@@ -323,7 +323,7 @@ func (s *egressIPScheduler) getMaxEgressIPsByNode(nodeName string) int {
 // schedule takes the spec of Egress and ExternalIPPool and the state of memberlist cluster as inputs, generates
 // scheduling results deterministically. When every Node's capacity is sufficient, each Egress's schedule is independent
 // and is only determined by the consistent hash map. When any Node's capacity is insufficient, one Egress's schedule
-// may be affected by Egresses created before it. It will be triggerred when any schedulable Egress changes or the state
+// may be affected by Egresses created before it. It will be triggered when any schedulable Egress changes or the state
 // of memberlist cluster changes, and will notify Egress schedule event subscribers of Egresses that are rescheduled.
 //
 // Note that it's possible that different agents decide different IP - Node assignment because their caches of Egress or

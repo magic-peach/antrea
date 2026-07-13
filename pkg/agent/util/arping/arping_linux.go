@@ -27,7 +27,7 @@ const (
 	protoARP = 1544
 )
 
-// GratuitousARPOverIface sends an gratuitous arp over interface 'iface' from 'srcIP'.
+// GratuitousARPOverIface sends a gratuitous arp over interface 'iface' from 'srcIP'.
 // It refers to "github.com/j-keck/arping" and is simplified and made thread-safe.
 func GratuitousARPOverIface(srcIP net.IP, iface *net.Interface) error {
 	ipv4 := srcIP.To4()
